@@ -19,7 +19,7 @@ included.
 nabi add interpolate
 ```
 
-Needs Nabi 0.1 or later. It depends on `linalg` and `autodiff`.
+Needs Nabi 0.2 or later. It depends on `linalg` and `autodiff`.
 
 ## Usage
 
