@@ -1,4 +1,4 @@
-use pkg::scatter::{Delaunay, Kernel, KdTree, LinearND, Method, NearestND, Rbf, griddata, incircle, orient2d};
+use pkg::scatter::{Delaunay, KdTree, Kernel, LinearND, Method, NearestND, Rbf, griddata, incircle, orient2d};
 use pkg::tests::suite::{close, expect, throws_kind};
 use core::array::{Array, Matrix, Vector};
 use std::random::{Rng, Xoshiro256PlusPlus};
